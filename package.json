@@ -1,0 +1,27 @@
+{
+  "name": "unfaithful-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bot modular de WhatsApp para UNFAITHFUL BOT 🥀",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "check:providers": "node scripts/check-providers.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "dotenv": "^16.4.7",
+    "jsqr": "^1.4.0",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.4"
+  },
+  "allowScripts": {
+    "@whiskeysockets/baileys@6.7.24": true,
+    "protobufjs@7.6.6": true
+  }
+}
